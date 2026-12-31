@@ -1,1 +1,1 @@
-# pavandhakar.github.io
+google.com, pub-1742552663345584, DIRECT, f08c47fec0942fa0
